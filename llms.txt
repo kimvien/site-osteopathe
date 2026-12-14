@@ -6,7 +6,7 @@ Prise en charge du nourrisson, de la femme enceinte, du sportif, des douleurs de
 
 ## Cabinets et contact
 
-- [Accueil](https://osteopathe-caen-ouistreham.fr/index.html): présentation du cabinet de Ouistreham et des prises en charge
+- [Accueil](https://osteopathe-caen-ouistreham.fr/): présentation du cabinet de Ouistreham et des prises en charge
 - [Votre ostéopathe](https://osteopathe-caen-ouistreham.fr/joris-dargazanli-osteopathe.html): parcours, diplôme, numéro ADELI 140001397, formations et façon de travailler de Joris Dargazanli
 - [Ostéopathe à Caen](https://osteopathe-caen-ouistreham.fr/osteopathe-caen.html): cabinet du 43 rue Gémare, accès et horaires
 - [Communes autour de Ouistreham](https://osteopathe-caen-ouistreham.fr/osteopathe-autour-de-ouistreham.html): patients de la Côte de Nacre et des environs
@@ -18,12 +18,18 @@ Prise en charge du nourrisson, de la femme enceinte, du sportif, des douleurs de
 ## Prises en charge
 
 - [L'ostéopathie](https://osteopathe-caen-ouistreham.fr/osteopathie.html): définition, déroulement d'une séance, techniques
-- [Nourrisson](https://osteopathe-caen-ouistreham.fr/nourrisson.html): troubles du nourrisson
-- [Femme enceinte](https://osteopathe-caen-ouistreham.fr/femme-enceinte.html)
-- [Ostéopathe du sport à Caen](https://osteopathe-caen-ouistreham.fr/sport-caen.html)
+- [Nourrisson](https://osteopathe-caen-ouistreham.fr/nourrisson.html): troubles du nourrisson — tête plate, coliques, reflux, constipation
+- [Ostéopathe nourrisson à Caen](https://osteopathe-caen-ouistreham.fr/nourrisson-caen.html): cabinet du 43 rue Gémare, techniques très douces
+- [Ostéopathe nourrisson à Ouistreham](https://osteopathe-caen-ouistreham.fr/nourrisson-ouistreham.html): cabinet du 4 route de Lion, plagiocéphalie, coliques, reflux
+- [Femme enceinte](https://osteopathe-caen-ouistreham.fr/femme-enceinte.html): douleurs lombaires, bassin, sciatique, préparation à l'accouchement
+- [Ostéopathe du sport à Caen](https://osteopathe-caen-ouistreham.fr/sport-caen.html): entorses, tendinites, douleurs d'effort, reprise après blessure
+- [Ostéopathe du sport à Ouistreham](https://osteopathe-caen-ouistreham.fr/sport-ouistreham.html): suivi du sportif, prévention et récupération
 - [Les traumatismes du sport](https://osteopathe-caen-ouistreham.fr/traumatismes.html)
 - [Les pathologies dégénératives](https://osteopathe-caen-ouistreham.fr/pathologies-degeneratives.html): arthrose cervicale, lombaire, de hanche et du genou
-- [Questions fréquentes](https://osteopathe-caen-ouistreham.fr/faq.html)
+- [Ostéopathe à domicile](https://osteopathe-caen-ouistreham.fr/domicile.html): mobilité réduite, seniors, personnes ne pouvant se déplacer
+- [Ostéopathe en entreprise](https://osteopathe-caen-ouistreham.fr/entreprise.html): troubles musculo-squelettiques, ergonomie du poste
+- [Ostéopathe en urgence](https://osteopathe-caen-ouistreham.fr/urgences.html): dos bloqué, lumbago, torticolis — créneaux réservés chaque jour
+- [Questions fréquentes](https://osteopathe-caen-ouistreham.fr/faq.html): ordonnance, déroulement, craquements, nombre de séances, remboursement, limites
 
 ## Articles
 
@@ -44,6 +50,13 @@ Prise en charge du nourrisson, de la femme enceinte, du sportif, des douleurs de
 - [Troubles digestifs](https://osteopathe-caen-ouistreham.fr/article-troubles-digestifs.html): troubles fonctionnels, côlon irritable, signes d'alerte, ce qui aide
 - [Endométriose](https://osteopathe-caen-ouistreham.fr/article-endometriose.html): symptômes, parcours de soins, ostéopathie en complément
 - [Syndrome de l'essuie-glace](https://osteopathe-caen-ouistreham.fr/article-essuie-glace.html): douleur externe du genou du coureur, exercices et reprise
+- [Nourrisson qui pousse et pleure (dyschésie)](https://osteopathe-caen-ouistreham.fr/article-dyschesie-infantile.html): définition, durée, que faire, signes d'alerte
+- [Douleurs de grossesse](https://osteopathe-caen-ouistreham.fr/article-femmes-enceintes-osteopathie.html): mal de dos, bassin, sciatique ; signes d'alerte et ce que disent les études
+- [Choisir un ostéopathe pédiatrique](https://osteopathe-caen-ouistreham.fr/article-osteopathe-pediatrique-qualifie.html): titre, formation, certificat avant 6 mois, promesses à fuir
+- [Fibromyalgie](https://osteopathe-caen-ouistreham.fr/article-fibromyalgie.html): symptômes, diagnostic, activité physique adaptée selon la HAS
+- [Commotion cérébrale et vertiges](https://osteopathe-caen-ouistreham.fr/article-commotions-vertiges.html): reconnaître une commotion, signes d'urgence, récupération
+- [Mal de dos au jardin, reprise du sport](https://osteopathe-caen-ouistreham.fr/article-dos-jardinage-reprise-sport.html): lumbago, tendinite, gestes qui protègent le dos
+- [Ostéopathe à Riva-Bella](https://osteopathe-caen-ouistreham.fr/article-osteopathe-riva-bella.html): quartier balnéaire de Ouistreham, à deux pas de la plage
 
 ## Communes proches
 

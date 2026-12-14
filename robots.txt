@@ -1,4 +1,59 @@
+# osteopathe-caen-ouistreham.fr
+# Tout le site est ouvert au crawl, moteurs de recherche comme moteurs IA.
+# Les blocs explicites ci-dessous ne changent rien au comportement actuel :
+# ils documentent le choix, pour qu'une future restriction sur "*" ne coupe
+# pas par inadvertance la visibilite dans les reponses generees par IA.
+
 User-agent: *
+Allow: /
+
+# --- Moteurs de recherche ---
+# Note : les AI Overviews de Google sont servies par Googlebot. Elles ne
+# dependent pas de Google-Extended, qui ne pilote que Gemini et l'entrainement.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# --- Moteurs et assistants IA ---
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://osteopathe-caen-ouistreham.fr/sitemap.xml

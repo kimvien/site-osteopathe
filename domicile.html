@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12262F">
 <title>Ostéopathe à domicile à Caen et Ouistreham | Dargazanli</title>
 <meta name="description" content="Consultation d'ostéopathie à domicile à Caen et Ouistreham pour les personnes à mobilité réduite, séniors ou dans l'incapacité de se déplacer.">
 <meta property="og:locale" content="fr_FR">
@@ -12,27 +13,80 @@
 <meta property="og:description" content="Consultation d'ostéopathie à domicile à Caen et Ouistreham pour les personnes à mobilité réduite, séniors ou dans l'incapacité de se déplacer.">
 <meta property="og:url" content="https://osteopathe-caen-ouistreham.fr/domicile.html">
 <meta property="og:image" content="https://osteopathe-caen-ouistreham.fr/Image%20site/osteopathe-domicile-caen.webp">
+<meta property="og:image:width" content="1156">
+<meta property="og:image:height" content="991">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://osteopathe-caen-ouistreham.fr/domicile.html">
-<link rel="icon" type="image/webp" href="https://osteopathe-caen-ouistreham.fr/Image%20site/LOGO2.webp">
-<link rel="preload" href="/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Ostéopathe à domicile",
+      "url": "https://osteopathe-caen-ouistreham.fr/domicile.html",
+      "serviceType": "Ostéopathie",
+      "provider": [
+        {
+          "@id": "https://osteopathe-caen-ouistreham.fr/#cabinet-ouistreham"
+        },
+        {
+          "@id": "https://osteopathe-caen-ouistreham.fr/osteopathe-caen.html#cabinet-caen"
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Ouistreham"
+        },
+        {
+          "@type": "City",
+          "name": "Caen"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://osteopathe-caen-ouistreham.fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ostéopathe à domicile",
+          "item": "https://osteopathe-caen-ouistreham.fr/domicile.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Aller au contenu</a>
 
-<div class="topbar">
+<aside class="topbar" aria-label="Coordonnées et téléphone du cabinet">
   <div class="wrap">
     <span>4 route de Lion, 14150 Ouistreham &middot; 43 rue G&eacute;mare, 14000 Caen</span>
     <a href="tel:+33609023416">06 09 02 34 16</a>
   </div>
-</div>
+</aside>
 
 <header class="site">
   <div class="wrap">
     <a class="brand" href="/">
-      <img src="https://osteopathe-caen-ouistreham.fr/Image%20site/logo-120.webp" width="38" height="38" alt="Logo Joris Dargazanli Ostéopathe" style="height:38px;width:38px;border-radius:50%;object-fit:cover;">
+      <img src="Image%20site/logo-120.webp" width="38" height="38" alt="Logo Joris Dargazanli Ostéopathe" style="height:38px;width:38px;border-radius:50%;object-fit:cover;">
       <span>Joris Dargazanli<small>Ostéopathe D.O. &mdash; Caen &amp; Ouistreham</small></span>
     </a>
     <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox" aria-label="Menu">
@@ -82,7 +136,7 @@
 <main id="main">
 <section class="page-hero">
     <div class="wrap">
-      <a class="breadcrumb" href="/">&larr; Accueil</a>
+      <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/">Accueil</a><span class="sep" aria-hidden="true">&rsaquo;</span><span aria-current="page">Ostéopathe à domicile</span></nav>
       <p class="eyebrow" style="margin-top:14px;">Consultation à domicile</p>
       <h1>Ostéopathe à domicile</h1>
       <p>Des créneaux dédiés pour les patients dans l'incapacité de se déplacer jusqu'au cabinet.</p>
@@ -97,7 +151,7 @@
   <h2 style="margin-top:0;">RDV avec l'ostéopathe à domicile</h2>
   <p>Une personne à mobilité réduite, une <strong>sciatique</strong> ou un lumbago aigu : votre <strong>ostéopathe à domicile</strong> se déplace chez vous avec une table transportable, dans Caen et ses alentours.</p>
 
-  <img src="https://osteopathe-caen-ouistreham.fr/Image%20site/osteopathe-domicile-caen.webp" width="500" height="429" alt="Ostéopathe à domicile à Caen" class="inline-figure" fetchpriority="high" decoding="async">
+  <img src="Image%20site/osteopathe-domicile-caen.webp" srcset="Image%20site/osteopathe-domicile-caen-400w.webp 400w, Image%20site/osteopathe-domicile-caen-800w.webp 800w, Image%20site/osteopathe-domicile-caen.webp 1156w" sizes="(max-width: 700px) calc(100vw - 40px), 280px" width="500" height="429" alt="Ostéopathe à domicile à Caen" class="inline-figure" fetchpriority="high" decoding="async">
 
   <h2>Comment se déroule une séance d'ostéopathie à domicile ?</h2>
   <p>La seule différence avec une consultation au cabinet est le côté intime et apaisant du local. L'ostéopathe installera sa table dans une pièce adaptée et lumineuse. Après une anamnèse complète, l'objectif sera de rétablir la motricité et la mobilité du patient afin qu'il puisse subvenir à ses tâches quotidiennes ou reprendre le travail.</p>
