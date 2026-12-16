@@ -450,6 +450,18 @@ footer.site a:hover{color:var(--white);}
 .prose p.article-cta{color:var(--ink);}
 .article-cta a{color:var(--clay);}
 
+/* ---------- articles : schémas et tableaux ---------- */
+.prose figure.schema{clear:both; margin:24px 0 28px;}
+.prose figure.schema svg{display:block; width:100%; max-width:560px; height:auto; margin:0 auto;}
+.prose figure.schema figcaption{font-size:.88rem; color:#56625C; margin:10px auto 0; max-width:560px;}
+.table-wrap{clear:both; overflow-x:auto; margin:0 0 22px;}
+.prose table{width:100%; border-collapse:collapse; font-size:.93rem; background:var(--white);}
+.prose caption{caption-side:top; text-align:left; font-size:.85rem; color:#56625C; padding:0 0 8px;}
+.prose th, .prose td{padding:10px 12px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); color:#2B3530;}
+.prose thead th{font-family:var(--mono); font-size:.7rem; letter-spacing:.06em; text-transform:uppercase; color:var(--seaglass-ink); background:var(--chalk-warm); font-weight:500;}
+.prose tbody th{font-weight:600; color:var(--tide);}
+@media (max-width:560px){.prose th, .prose td{padding:9px 8px; font-size:.88rem;}}
+
 /* ---------- mobile : menu défilant et barre de réservation ---------- */
 .mobile-cta{display:none;}
 @media (max-width:880px){
